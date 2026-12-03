@@ -125,3 +125,10 @@ LIGHT AND SIMPLE
 3. Click "Update Review", then "Resubmit to App Review" on the submission page.
 4. Reload and check the status says "Waiting for Review". Only then is it done.
 5. If Apple rejects again for 4.3, send the appeal text using the form link above.
+
+## Since the resubmission (updated 2026-12-02)
+- Still "Waiting for Review" on 2026-12-02, no new message from Apple. Likely the longer "extended review" Apple mentioned. Do not cancel and resubmit; that restarts the wait.
+- China mainland removed from Pricing and Availability (174 countries). China needs a government ICP filing number we don't have.
+- App Status Reports emails turned on (World) in Troy's App Store Connect profile, so status changes now arrive by email.
+- Still to do after approval: EU Digital Services Act setup on the App Compliance page (likely "not a trader").
+- If rejected again for 4.3: send the appeal above.
